@@ -5,9 +5,9 @@ VisualStudioVersion = 18.1.11312.151 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD", "DVLD.csproj", "{A3315A0C-FA05-4208-A66E-C15CA9DEBE76}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD_Bussniss", "..\DVLD_Bussniss\DVLD_Bussniss.csproj", "{DB288B7F-A3A6-42E7-9DDA-142BB3AE8C80}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD_Bussniss", "DVLD_Bussniss\DVLD_Bussniss.csproj", "{DB288B7F-A3A6-42E7-9DDA-142BB3AE8C80}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD_DataLayer", "..\DVLD_DataLayer\DVLD_DataLayer.csproj", "{F8A14ADF-0448-412F-961F-D526567A6738}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD_DataLayer", "DVLD_DataLayer\DVLD_DataLayer.csproj", "{F8A14ADF-0448-412F-961F-D526567A6738}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -35,3 +35,4 @@ Global
 		SolutionGuid = {8DFF01D0-D42B-474D-AB46-E8E24A317856}
 	EndGlobalSection
 EndGlobal
+

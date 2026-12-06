@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -607,7 +607,7 @@
     <None Include="Icons\Icons\Calendar 32.png" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\DVLD_Bussniss\DVLD_Bussniss.csproj">
+    <ProjectReference Include="DVLD_Bussniss\DVLD_Bussniss.csproj">
       <Project>{db288b7f-a3a6-42e7-9dda-142bb3ae8c80}</Project>
       <Name>DVLD_Bussniss</Name>
     </ProjectReference>
@@ -619,7 +619,7 @@
     <None Include="Icons\Icons\Race Car Driver SVG - Motorsport Professional Driver Silhouette Clip Art Cut File, Instant Download, Commercial Use, svg png jpg eps pdf.jpg" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Icons\Icons\carro ícones, vintage carros, único ícones, e uma carro logotipo com uma prata fundo, ilustração.jpg" />
+    <None Include="Icons\Icons\carro Ã­cones, vintage carros, Ãºnico Ã­cones, e uma carro logotipo com uma prata fundo, ilustraÃ§Ã£o.jpg" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Icons\Icons\Number 32.png" />

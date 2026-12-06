@@ -1,5 +1,3 @@
-.vs/
-*.suo
-*.user
-bin/
+﻿bin/
 obj/
+.vs/
