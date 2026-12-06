@@ -77,6 +77,7 @@
             this.Controls.Add(this.cntrlPersonCardWithFilter1);
             this.Controls.Add(this.lblTitle);
             this.Name = "frmFindPerson";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "FindPerson";
             this.ResumeLayout(false);
 

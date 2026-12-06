@@ -19,7 +19,7 @@ namespace DVLD.Controls
         private clsPerson _Person; // person selected from database 
         private int _PersonID = -1;
 
-        public int PersonID
+        public int PersonID 
         {
             get { return _PersonID; }
         }

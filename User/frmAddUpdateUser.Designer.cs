@@ -325,6 +325,7 @@
             this.Controls.Add(this.btnSave);
             this.Controls.Add(this.tcUserInfo);
             this.Name = "frmAddUpdateUser";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmAddUpdateUser";
             this.Load += new System.EventHandler(this.frmAddUpdateUser_Load_1);
             this.tcUserInfo.ResumeLayout(false);

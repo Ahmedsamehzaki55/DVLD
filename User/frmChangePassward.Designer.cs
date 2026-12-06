@@ -203,6 +203,7 @@
             this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.ctrlUserCard1);
             this.Name = "frmChangePassward";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmChangePassward";
             this.Load += new System.EventHandler(this.frmChangePassward_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();

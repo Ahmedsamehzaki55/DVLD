@@ -62,7 +62,7 @@
             this.dgvPeople.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvPeople.ContextMenuStrip = this.cmsPeople;
             this.dgvPeople.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
-            this.dgvPeople.Location = new System.Drawing.Point(17, 251);
+            this.dgvPeople.Location = new System.Drawing.Point(17, 264);
             this.dgvPeople.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.dgvPeople.MultiSelect = false;
             this.dgvPeople.Name = "dgvPeople";
@@ -77,7 +77,7 @@
             this.dgvPeople.RowHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvPeople.RowHeadersWidth = 51;
             this.dgvPeople.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvPeople.Size = new System.Drawing.Size(1594, 371);
+            this.dgvPeople.Size = new System.Drawing.Size(1631, 371);
             this.dgvPeople.TabIndex = 1;
             this.dgvPeople.TabStop = false;
             this.dgvPeople.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvPeople_CellContentClick);
@@ -229,7 +229,7 @@
             this.btnClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnClose.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnClose.Location = new System.Drawing.Point(673, 630);
+            this.btnClose.Location = new System.Drawing.Point(691, 643);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(190, 48);
             this.btnClose.TabIndex = 100;
@@ -268,7 +268,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1650, 690);
+            this.ClientSize = new System.Drawing.Size(1661, 698);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.lblRecordsCount);
             this.Controls.Add(this.label1);
@@ -280,6 +280,7 @@
             this.Controls.Add(this.dgvPeople);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmListPepole";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "frmListPepole";
             this.Load += new System.EventHandler(this.frmListPepole_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvPeople)).EndInit();

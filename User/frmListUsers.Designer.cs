@@ -204,7 +204,7 @@
             // 
             // btnAddUser
             // 
-            this.btnAddUser.BackColor = System.Drawing.Color.Maroon;
+            this.btnAddUser.BackColor = System.Drawing.Color.DimGray;
             this.btnAddUser.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAddUser.Image = global::DVLD.Properties.Resources.Add_Person_40;
             this.btnAddUser.Location = new System.Drawing.Point(994, 172);
@@ -301,6 +301,7 @@
             this.Controls.Add(this.txtFilterValue);
             this.Controls.Add(this.label1);
             this.Name = "frmListUsers";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmListUsers";
             this.Load += new System.EventHandler(this.frmListUsers_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).EndInit();
